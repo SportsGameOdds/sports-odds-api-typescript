@@ -155,15 +155,11 @@ export namespace Event {
     export interface ByBookmaker {
       available?: boolean;
 
-      bookmakerID?: string;
-
       closeOdds?: string;
 
       closeOverUnder?: string;
 
       closeSpread?: string;
-
-      isMainLine?: boolean;
 
       lastUpdatedAt?: string;
 
