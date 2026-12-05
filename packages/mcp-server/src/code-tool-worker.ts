@@ -116,7 +116,7 @@ const fuse = new Fuse(
     'client.sports.get',
     'client.stats.get',
     'client.account.getUsage',
-    'client.stream.events',
+    'client.streams.events',
   ],
   { threshold: 1, shouldSort: true },
 );

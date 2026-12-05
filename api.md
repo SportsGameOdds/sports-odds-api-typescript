@@ -82,12 +82,12 @@ Methods:
 
 - <code title="get /account/usage">client.account.<a href="./src/resources/account.ts">getUsage</a>() -> AccountUsage</code>
 
-# Stream
+# Streams
 
 Types:
 
-- <code><a href="./src/resources/stream.ts">StreamEventsResponse</a></code>
+- <code><a href="./src/resources/streams.ts">StreamEventsResponse</a></code>
 
 Methods:
 
-- <code title="get /stream/events">client.stream.<a href="./src/resources/stream.ts">events</a>({ ...params }) -> StreamEventsResponse</code>
+- <code title="get /streams/events">client.streams.<a href="./src/resources/streams.ts">events</a>({ ...params }) -> StreamEventsResponse</code>

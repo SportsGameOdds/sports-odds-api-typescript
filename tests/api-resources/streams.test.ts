@@ -7,9 +7,9 @@ const client = new SportsGameOdds({
   baseURL: process.env['TEST_API_BASE_URL'] ?? 'http://127.0.0.1:4010',
 });
 
-describe('resource stream', () => {
+describe('resource streams', () => {
   test('events', async () => {
-    const responsePromise = client.stream.events();
+    const responsePromise = client.streams.events();
     const rawResponse = await responsePromise.asResponse();
     expect(rawResponse).toBeInstanceOf(Response);
     const response = await responsePromise;
@@ -22,11 +22,14 @@ describe('resource stream', () => {
   test('events: request options and params are passed correctly', async () => {
     // ensure the request options are being passed correctly by passing an invalid HTTP method in order to cause an error
     await expect(
-      client.stream.events(
+      client.streams.events(
         {
+          bookmakerID: 'bookmakerID',
           eventID: 'eventID',
-          feed: 'feed',
           leagueID: 'leagueID',
+          oddID: 'oddID',
+          since: 'since',
+          started: false,
         },
         { path: '/_stainless_unknown_path' },
       ),
