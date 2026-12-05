@@ -26,7 +26,7 @@ import { Market, MarketGetParams, Markets, MarketsNextCursorPage } from './resou
 import { Player, PlayerGetParams, Players, PlayersNextCursorPage } from './resources/players';
 import { Sport, SportGetResponse, Sports } from './resources/sports';
 import { Stat, StatGetParams, StatGetResponse, Stats } from './resources/stats';
-import { Stream, StreamEventsParams, StreamEventsResponse } from './resources/stream';
+import { StreamEventsParams, StreamEventsResponse, Streams } from './resources/streams';
 import { Team, TeamGetParams, Teams, TeamsNextCursorPage } from './resources/teams';
 import { type Fetch } from './internal/builtin-types';
 import { HeadersLike, NullableHeaders, buildHeaders } from './internal/headers';
@@ -818,7 +818,7 @@ export class SportsGameOdds {
   /**
    * Get info about Events (includes odds, results, teams, and other metadata)
    */
-  stream: API.Stream = new API.Stream(this);
+  streams: API.Streams = new API.Streams(this);
 }
 
 SportsGameOdds.Events = Events;
@@ -829,7 +829,7 @@ SportsGameOdds.Leagues = Leagues;
 SportsGameOdds.Sports = Sports;
 SportsGameOdds.Stats = Stats;
 SportsGameOdds.Account = Account;
-SportsGameOdds.Stream = Stream;
+SportsGameOdds.Streams = Streams;
 
 export declare namespace SportsGameOdds {
   export type RequestOptions = Opts.RequestOptions;
@@ -891,7 +891,7 @@ export declare namespace SportsGameOdds {
   };
 
   export {
-    Stream as Stream,
+    Streams as Streams,
     type StreamEventsResponse as StreamEventsResponse,
     type StreamEventsParams as StreamEventsParams,
   };

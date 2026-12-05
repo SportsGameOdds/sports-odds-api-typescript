@@ -59,10 +59,10 @@ export const sdkMethods: SdkMethod[] = [
     httpPath: '/account/usage',
   },
   {
-    clientCallName: 'client.stream.events',
-    fullyQualifiedName: 'stream.events',
+    clientCallName: 'client.streams.events',
+    fullyQualifiedName: 'streams.events',
     httpMethod: 'get',
-    httpPath: '/stream/events',
+    httpPath: '/streams/events',
   },
 ];
 

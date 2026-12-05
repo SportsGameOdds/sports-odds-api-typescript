@@ -7,5 +7,5 @@ export { Markets, type Market, type MarketGetParams, type MarketsNextCursorPage 
 export { Players, type Player, type PlayerGetParams, type PlayersNextCursorPage } from './players';
 export { Sports, type Sport, type SportGetResponse } from './sports';
 export { Stats, type Stat, type StatGetResponse, type StatGetParams } from './stats';
-export { Stream, type StreamEventsResponse, type StreamEventsParams } from './stream';
+export { Streams, type StreamEventsResponse, type StreamEventsParams } from './streams';
 export { Teams, type Team, type TeamGetParams, type TeamsNextCursorPage } from './teams';
